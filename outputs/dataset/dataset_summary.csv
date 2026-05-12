@@ -1,0 +1,15 @@
+﻿split,class_name,count
+train,Surprise,1290
+train,Fear,281
+train,Disgust,717
+train,Happiness,4772
+train,Sadness,1982
+train,Anger,705
+train,Neutral,2524
+test,Surprise,329
+test,Fear,74
+test,Disgust,160
+test,Happiness,1185
+test,Sadness,478
+test,Anger,162
+test,Neutral,680

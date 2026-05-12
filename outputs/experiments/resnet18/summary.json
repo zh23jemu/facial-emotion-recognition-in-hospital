@@ -1,0 +1,11 @@
+{
+  "model_name": "resnet18",
+  "best_epoch": 16,
+  "best_val_accuracy": 0.8288787483702738,
+  "best_val_macro_precision": 0.7970245500089524,
+  "best_val_macro_recall": 0.747378847405917,
+  "best_val_macro_f1": 0.767230066170513,
+  "elapsed_seconds": 2300.04,
+  "elapsed": "38m 20s",
+  "checkpoint": "E:\\面向医院场景的人脸情绪识别系统\\outputs\\experiments\\resnet18\\best_model.pt"
+}

@@ -1,0 +1,32 @@
+{
+  "workspace_revision": 1,
+  "update_protocol_revision": 1,
+  "git_exclude_mode": "skipped",
+  "bridged_entries": {},
+  "files": {
+    "context_brief": {
+      "file_revision": 1,
+      "updated_at": "2026-05-12T20:43:49+08:00",
+      "writer_id": "RecallLoom",
+      "base_workspace_revision": 1
+    },
+    "rolling_summary": {
+      "file_revision": 1,
+      "updated_at": "2026-05-12T20:43:49+08:00",
+      "writer_id": "RecallLoom",
+      "base_workspace_revision": 1
+    },
+    "update_protocol": {
+      "file_revision": 1,
+      "updated_at": "2026-05-12T20:43:49+08:00",
+      "writer_id": "RecallLoom",
+      "base_workspace_revision": 1
+    }
+  },
+  "daily_logs": {
+    "latest_file": null,
+    "latest_entry_id": null,
+    "latest_entry_seq": 0,
+    "entry_count": 0
+  }
+}

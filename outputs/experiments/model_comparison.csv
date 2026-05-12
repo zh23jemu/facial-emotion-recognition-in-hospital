@@ -1,0 +1,2 @@
+﻿model_name,best_epoch,best_val_accuracy,best_val_macro_precision,best_val_macro_recall,best_val_macro_f1,elapsed_seconds,elapsed,checkpoint
+swin_t,19,0.8666883963494133,0.8212908558130919,0.7923404266299457,0.8044853957689381,4733.24,1h 18m 53s,E:\面向医院场景的人脸情绪识别系统\outputs\experiments\swin_t\best_model.pt

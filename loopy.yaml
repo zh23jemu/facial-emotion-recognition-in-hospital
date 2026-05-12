@@ -1,0 +1,8 @@
+# 文件路径：datasets/expression/loopy.yaml
+
+train: ../train/images
+val: ../test/images
+
+# Classes
+nc: 7
+names: ["Surprise", "Fear", "Disgust", "Happiness", "Sadness", "Anger", "Neutral"]

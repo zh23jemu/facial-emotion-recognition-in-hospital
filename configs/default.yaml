@@ -1,0 +1,61 @@
+project_name: "hospital_emotion_recognition"
+seed: 42
+
+dataset:
+  root: "expression"
+  train_split: "train"
+  val_split: "test"
+  image_dir_candidates: ["image", "images"]
+  label_dir_candidates: ["labels", "label"]
+  image_size: 224
+  crop_padding: 0.18
+  min_box_size: 12
+  class_names:
+    - "Surprise"
+    - "Fear"
+    - "Disgust"
+    - "Happiness"
+    - "Sadness"
+    - "Anger"
+    - "Neutral"
+  hospital_emotion_map:
+    Surprise: "Anxiety"
+    Fear: "Anxiety"
+    Disgust: "Irritability"
+    Happiness: "Pleasure"
+    Sadness: "Anxiety"
+    Anger: "Anger"
+    Neutral: "Calm"
+
+training:
+  output_dir: "outputs/experiments"
+  models: ["resnet18", "mobilenet_v3_small", "swin_t"]
+  epochs: 10
+  batch_size: 32
+  num_workers: 0
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  patience: 5
+  use_pretrained: true
+  freeze_backbone_epochs: 1
+  class_weighting: true
+  weighted_sampler: false
+
+inference:
+  checkpoint: "outputs/experiments/best_model.pt"
+  model_name: "resnet18"
+  camera_index: 0
+  update_interval_seconds: 1.0
+  face_detector: "haar"
+  confidence_threshold: 0.45
+
+alerts:
+  low_threshold: 40
+  medium_threshold: 60
+  high_threshold: 80
+  warning_emotions: ["Anger", "Irritability", "Anxiety"]
+  cooldown_seconds: 10
+  sqlite_path: "outputs/hospital_emotion.db"
+  csv_dir: "outputs/alerts"
+  enable_sms: false
+  enable_app_push: false

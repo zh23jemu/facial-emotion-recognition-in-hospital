@@ -1,0 +1,11 @@
+{
+  "model_name": "simple_cnn",
+  "best_epoch": 16,
+  "best_val_accuracy": 0.0710560625814863,
+  "best_val_macro_precision": 0.07472208997517955,
+  "best_val_macro_recall": 0.23244531530372461,
+  "best_val_macro_f1": 0.07481043893237778,
+  "elapsed_seconds": 2315.91,
+  "elapsed": "38m 35s",
+  "checkpoint": "E:\\面向医院场景的人脸情绪识别系统\\outputs\\experiments\\simple_cnn\\best_model.pt"
+}

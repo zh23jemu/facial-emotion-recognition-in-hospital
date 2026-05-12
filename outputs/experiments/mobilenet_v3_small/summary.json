@@ -1,0 +1,11 @@
+{
+  "model_name": "mobilenet_v3_small",
+  "best_epoch": 12,
+  "best_val_accuracy": 0.6926336375488917,
+  "best_val_macro_precision": 0.6162101898640948,
+  "best_val_macro_recall": 0.6497519252380785,
+  "best_val_macro_f1": 0.6257778766351257,
+  "elapsed_seconds": 1833.32,
+  "elapsed": "30m 33s",
+  "checkpoint": "E:\\面向医院场景的人脸情绪识别系统\\outputs\\experiments\\mobilenet_v3_small\\best_model.pt"
+}
